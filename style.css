@@ -1,0 +1,47 @@
+input {
+  background: rgb(250, 250, 250);
+  height: 60px;
+  width: 320px;
+  border: none;
+  font-size: 30px;
+  text-align: right;
+}
+.Signs {
+  background: rgb(65, 65, 65);
+  border-width: thick;
+  height: 80px;
+  width: 80px;
+  font-size: 30px;
+  border-radius: 25px;
+  border-style: solid;
+  border-color: rgb(65, 65, 65);
+  background: radial-gradient(circle at 35% 35%, #414141, #222222);
+  border: none;
+  margin: 1.5px;
+} 
+.Numbers {
+  background: rgb(150, 150, 150);
+  border-color: rgb(150, 150, 150);
+  border-width: thick;
+  height: 80px;
+  width: 80px;
+  font-size: 30px;
+  border-radius: 25px;
+  border-style: solid;
+  background: radial-gradient(circle at 35% 35%, #969696, #222222);
+  border: none;
+  margin: 1.5px;
+} 
+.Equal {
+  background: rgb(200, 200, 200);
+  border-color: rgb(200, 200, 200);
+  border-width: thick;
+  height: 80px;
+  width: 80px;
+  font-size: 30px;
+  border-radius: 25px;
+  border-style: solid;
+  background: radial-gradient(circle at 35% 35%, #DCDCDC, #222222);
+  border: none;
+  margin: 1.5px;
+}
